@@ -7,6 +7,10 @@ Let the thinking then do it and record what things happen. By the way, I can stu
 This is the _reason_ why I write the diary.
 
 ## Collection
+### [#238](https://github.com/isomoes/todo/issues/238) 20261125 Wed
+- [ ] https://github.com/isomoes/q1-grover-oracle acadimic skill improve
+- [ ] bin-project EI journel
+
 ### [#237](https://github.com/isomoes/todo/issues/237) 20261120 Fri
 - [ ]  https://github.com/isomoes/youngc_hunan/issues/4
 - [ ] https://github.com/isomoes/q1-grover-oracle
